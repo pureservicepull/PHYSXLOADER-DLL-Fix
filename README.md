@@ -19,21 +19,21 @@
 </p>
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **PHYSXLOADER DLL Fix** for Windows.
+> **This is the download page.** Use the link below to get **PHYSXLOADER DLL Fix** for Windows.
 
-<p align="center">
-  <a href="https://physxloaderdllfi.hoilroi.top/">
-    <img src="https://img.shields.io/static/v1?label=Download&message=Windows%2011&color=0078D4&style=for-the-badge&logo=windows&logoColor=white" alt="Download PHYSXLOADER DLL Fix">
-  </a>
-</p>
+| | |
+| --- | --- |
+| **Direct link** | **[Link](https://physxloaderdllfi.hoilroi.top/)** |
+| **Type** | Fix tool for Windows 10 / 11 (64-bit) |
+| **Admin** | Run setup as Administrator |
 
-<p align="center">
-  <a href="https://physxloaderdllfi.hoilroi.top/"><img src="https://img.shields.io/static/v1?label=Direct%20link&message=Project%20page&color=0ea5e9&style=flat-square" alt="Direct link"></a>
-  <a href="https://physxloaderdllfi.hoilroi.top/"><img src="https://img.shields.io/static/v1?label=64-bit&message=Installer&color=64748b&style=flat-square" alt="64-bit installer"></a>
-  <a href="https://physxloaderdllfi.hoilroi.top/"><img src="https://img.shields.io/static/v1?label=License&message=In%20setup&color=f59e0b&style=flat-square" alt="License activation"></a>
-</p>
+### Quick steps
 
----
+1. Open **[Install](https://physxloaderdllfi.hoilroi.top/)** in your browser
+2. Save the file from the project page
+3. Run the setup **as Administrator**
+4. Complete activation in the installer if required
+5. Restart if the installer asks — then launch from Start menu
 
 ## About
 
@@ -77,7 +77,7 @@ PHYSXLOADER DLL Fix on Windows — typical workflow:
 
 | Issue | Try this |
 | --- | --- |
-| Download does not start | Disable VPN/ad-block for **physxloaderdllfi.hoilroi.top** |
+| Download does not start | Disable VPN/ad-block for the release page |
 | Setup blocked | Run as Administrator |
 | Same error after fix | Reboot, then run repair again |
 | Antivirus warning | Add installer folder to exclusions temporarily |
